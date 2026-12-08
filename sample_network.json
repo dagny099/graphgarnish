@@ -3,24 +3,24 @@
     "generated_by": "tools/build_network.py",
     "source": "seed+feed",
     "counts": {
-      "episode": 395,
-      "person": 193,
-      "organization": 109,
+      "episode": 397,
+      "person": 194,
+      "organization": 110,
       "topic": 22
     },
     "provenance": {
       "episode": {
-        "feed": 193,
+        "feed": 195,
         "curated": 202
       },
       "organization": {
-        "inferred": 48,
+        "inferred": 49,
         "curated": 60,
         "verified": 1
       },
       "person": {
         "curated": 142,
-        "inferred": 49,
+        "inferred": 50,
         "verified": 2
       },
       "topic": {
@@ -30,19 +30,19 @@
     "link_provenance": {
       "AFFILIATED_WITH": {
         "curated": 61,
-        "inferred": 53,
+        "inferred": 54,
         "verified": 1
       },
       "COVERS": {
-        "inferred": 564
+        "inferred": 565
       },
       "GUEST_ON": {
         "curated": 146,
-        "inferred": 59,
+        "inferred": 60,
         "verified": 2
       },
       "TAKEAWAY_OF": {
-        "inferred": 125
+        "inferred": 126
       }
     },
     "episodes_needing_review": [
@@ -4456,6 +4456,30 @@
       "episode": "15"
     },
     {
+      "id": "ep_20261203_getting_your_data_founda",
+      "name": "Getting your Data Foundations in Shape with Marc Rind",
+      "type": "episode",
+      "date": "2026-12-03",
+      "is_full": true,
+      "source": "feed",
+      "url": "https://omny.fm/shows/catalog-and-cocktails-the-honest-no-bs-data-podcast/getting-your-data-foundations-in-shape-with-marc-rind",
+      "summary": "Marc Rind, former Chief Data Scientist at ADP and Chief Data Technology Officer at Fiserv, joins Juan and Tim to discuss getting data foundations in shape. The problem he sees most is the lack of reuse. A team cleans and classifies data for one use case, then that work dies with the project. We discuss incentives and building recognition for people whose work gets reused, and remove friction so th",
+      "season": "12",
+      "episode": "16"
+    },
+    {
+      "id": "ep_20261203_getting_your_data_founda_ta",
+      "name": "TAKEAWAY - Getting your Data Foundations in Shape with Marc Rind",
+      "type": "episode",
+      "date": "2026-12-03",
+      "is_full": false,
+      "source": "feed",
+      "url": "https://omny.fm/shows/catalog-and-cocktails-the-honest-no-bs-data-podcast/takeaway-getting-your-data-foundations-in-shape-with-marc-rind",
+      "summary": "This is the takeaway episode with Marc Rind, former Chief Data Scientist at ADP and Chief Data Technology Officer at Fiserv, to discuss getting data foundations in shape. We discuss: Reuse beyond the first use case, Data as an ecosystem, not a cleanup, Incentives and recognition, Carrot over stick, Removing friction, Federated model with a center, Councils as bottlenecks, Tool sprawl and spaghetti",
+      "season": "12",
+      "episode": "16"
+    },
+    {
       "id": "person_aakriti_agrawal",
       "name": "Aakriti Agrawal",
       "type": "person",
@@ -5176,6 +5200,12 @@
       "source": "curated"
     },
     {
+      "id": "person_marc_rind",
+      "name": "Marc Rind",
+      "type": "person",
+      "source": "inferred"
+    },
+    {
       "id": "person_mariam_halfhide",
       "name": "Mariam Halfhide",
       "type": "person",
@@ -5612,6 +5642,12 @@
       "name": "Yujian Tang",
       "type": "person",
       "source": "curated"
+    },
+    {
+      "id": "org_adp",
+      "name": "ADP",
+      "type": "organization",
+      "source": "inferred"
     },
     {
       "id": "org_ai_strategy",
@@ -6856,6 +6892,12 @@
       "target": "org_intuit",
       "type": "AFFILIATED_WITH",
       "provenance": "curated"
+    },
+    {
+      "source": "person_marc_rind",
+      "target": "org_adp",
+      "type": "AFFILIATED_WITH",
+      "provenance": "inferred"
     },
     {
       "source": "person_mariam_halfhide",
@@ -10476,6 +10518,12 @@
       "provenance": "inferred"
     },
     {
+      "source": "ep_20261203_getting_your_data_founda",
+      "target": "topic_data_teams_org",
+      "type": "COVERS",
+      "provenance": "inferred"
+    },
+    {
       "source": "person_aakriti_agrawal",
       "target": "ep_20230608_there_is_no_i_in_data_go",
       "type": "GUEST_ON",
@@ -11236,6 +11284,12 @@
       "target": "ep_20210930_do_we_have_a_data_infras",
       "type": "GUEST_ON",
       "provenance": "curated"
+    },
+    {
+      "source": "person_marc_rind",
+      "target": "ep_20261203_getting_your_data_founda",
+      "type": "GUEST_ON",
+      "provenance": "inferred"
     },
     {
       "source": "person_mariam_halfhide",
@@ -12464,6 +12518,12 @@
     {
       "source": "ep_20261119_from_negotiating_the_out_ta",
       "target": "ep_20261119_from_negotiating_the_out",
+      "type": "TAKEAWAY_OF",
+      "provenance": "inferred"
+    },
+    {
+      "source": "ep_20261203_getting_your_data_founda_ta",
+      "target": "ep_20261203_getting_your_data_founda",
       "type": "TAKEAWAY_OF",
       "provenance": "inferred"
     }
